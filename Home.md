@@ -1,2 +1,1 @@
-Welcome to the domxsswiki wiki!
-1
+http://domxsswiki.googlecode.com/svn/wiki/
